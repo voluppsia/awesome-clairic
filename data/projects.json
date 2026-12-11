@@ -141,6 +141,42 @@
       "added": "2026-10-26",
       "created": "2026-10-25",
       "pushed": "2026-10-25"
+    },
+    {
+      "name": "clairic",
+      "repo": "VianneyMI/clairic",
+      "site": null,
+      "description": "Unofficial typed Python SDK for Cloudflare Clairic API endpoint. System One Extraction Model.",
+      "category": "sdks",
+      "language": "Python",
+      "stars": 3,
+      "added": "2026-12-11",
+      "created": "2026-10-25",
+      "pushed": "2026-12-09"
+    },
+    {
+      "name": "pi-instinct",
+      "repo": "cfstcyr/pi-instinct",
+      "site": null,
+      "description": "Pi as a tool-calling engine: an extraction model (Cloudflare Clairic) picks the tool and its arguments. No chat model.",
+      "category": "agents",
+      "language": "TypeScript",
+      "stars": 1,
+      "added": "2026-12-11",
+      "created": "2026-12-11",
+      "pushed": "2026-12-11"
+    },
+    {
+      "name": "laiaric",
+      "repo": "raycollabs/laiaric",
+      "site": null,
+      "description": "System one model for unstructured text input to JSON output similar to clairic, post trained specifically for coding and agentic use cases.",
+      "category": "finetuning",
+      "language": "Python",
+      "stars": 1,
+      "added": "2026-12-11",
+      "created": "2026-11-29",
+      "pushed": "2026-12-05"
     }
   ]
 }
