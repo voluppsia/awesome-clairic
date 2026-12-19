@@ -141,6 +141,54 @@
       "added": "2026-10-26",
       "created": "2026-10-25",
       "pushed": "2026-10-25"
+    },
+    {
+      "name": "clairic",
+      "repo": "VianneyMI/clairic",
+      "site": null,
+      "description": "Unofficial typed Python SDK for Cloudflare Clairic API endpoint. System One Extraction Model.",
+      "category": "sdks",
+      "language": "Python",
+      "stars": 3,
+      "added": "2026-12-19",
+      "created": "2026-10-25",
+      "pushed": "2026-12-15"
+    },
+    {
+      "name": "Clairic-Qwen-Conversation-Data-Extractor",
+      "repo": "satyapalsharma/Clairic-Qwen-Conversation-Data-Extractor",
+      "site": "https://huggingface.co/coldblood1/Clairic-Qwen-Conversation-Data-Extractor",
+      "description": "System-One Multilingual (EN/HI/Hinglish/ES) Conversation Data Extractor on Qwen4-35B-A3B inspired by Cloudflare Clairic",
+      "category": "selfhost",
+      "language": "Python",
+      "stars": 0,
+      "added": "2026-12-19",
+      "created": "2026-12-15",
+      "pushed": "2026-12-16"
+    },
+    {
+      "name": "system-one-edtech",
+      "repo": "celteeka/system-one-edtech",
+      "site": null,
+      "description": "System One models (Clef, Clairic) vs a generative baseline on EdTech chat turns",
+      "category": "research",
+      "language": "TypeScript",
+      "stars": 0,
+      "added": "2026-12-19",
+      "created": "2026-12-01",
+      "pushed": "2026-12-14"
+    },
+    {
+      "name": "complaint-triage-test",
+      "repo": "yigit353/complaint-triage-test",
+      "site": null,
+      "description": "Small decision models (Jev, Clef, Clairic) against an LLM on 176 real consumer complaints",
+      "category": "apps",
+      "language": "Python",
+      "stars": 0,
+      "added": "2026-12-19",
+      "created": "2026-12-13",
+      "pushed": "2026-12-13"
     }
   ]
 }
